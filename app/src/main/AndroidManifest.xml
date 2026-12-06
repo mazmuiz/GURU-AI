@@ -11,7 +11,7 @@
         android:allowBackup="true"
         android:label="AI Injector"
         android:supportsRtl="true"
-        android:theme="@style/Theme.AppCompat.DayNight.NoActionBar">
+        android:theme="@style/Theme.ExamOverlay">
 
         <activity
             android:name=".MainActivity"
@@ -22,13 +22,7 @@
             </intent-filter>
         </activity>
 
-        <service
-            android:name=".FloatingService"
-            android:exported="false"/>
-
-        <service
-            android:name=".ScreenCaptureService"
-            android:exported="false"
-            android:foregroundServiceType="mediaProjection"/>
+        <service android:name=".FloatingService" android:exported="false"/>
+        <service android:name=".ScreenCaptureService" android:exported="false" android:foregroundServiceType="mediaProjection"/>
     </application>
 </manifest>

@@ -1,95 +1,65 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#0F0F14"
+    android:background="#121212"
     android:orientation="vertical"
     android:padding="24dp"
     android:gravity="center">
 
-    <ImageView
-        android:layout_width="120dp"
-        android:layout_height="120dp"
-        android:src="@drawable/robot_mascot"
-        android:layout_marginBottom="16dp"/>
-
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="AI EXAM INJECTOR"
+        android:text="AI INJECTOR"
         android:textColor="#00E5FF"
         android:textSize="24sp"
         android:textStyle="bold"
-        android:letterSpacing="0.1"
-        android:shadowColor="#00E5FF"
-        android:shadowRadius="10"
-        android:layout_marginBottom="24dp"/>
+        android:layout_marginBottom="32dp"/>
 
-    <com.google.android.material.textfield.TextInputLayout
+    <EditText
+        android:id="@+id/apiKeyInput"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:hint="API Key"
-        app:boxBackgroundColor="#1E1E24"
-        app:boxStrokeColor="#00E5FF"
-        app:hintTextColor="#00E5FF"
-        android:layout_marginBottom="16dp">
-        <com.google.android.material.textfield.TextInputEditText
-            android:id="@+id/apiKeyInput"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:textColor="#FFFFFF"/>
-    </com.google.android.material.textfield.TextInputLayout>
+        android:textColor="#FFFFFF"
+        android:textColorHint="#888888"
+        android:layout_marginBottom="16dp"/>
 
-    <com.google.android.material.textfield.TextInputLayout
+    <EditText
+        android:id="@+id/apiBaseInput"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:hint="API Base URL"
-        app:boxBackgroundColor="#1E1E24"
-        app:boxStrokeColor="#00E5FF"
-        app:hintTextColor="#00E5FF"
-        android:layout_marginBottom="16dp">
-        <com.google.android.material.textfield.TextInputEditText
-            android:id="@+id/apiBaseInput"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="https://api.openai.com/v1"
-            android:textColor="#FFFFFF"/>
-    </com.google.android.material.textfield.TextInputLayout>
+        android:text="https://api.openai.com/v1"
+        android:textColor="#FFFFFF"
+        android:textColorHint="#888888"
+        android:layout_marginBottom="16dp"/>
 
-    <com.google.android.material.textfield.TextInputLayout
+    <EditText
+        android:id="@+id/modelInput"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:hint="Model AI"
-        app:boxBackgroundColor="#1E1E24"
-        app:boxStrokeColor="#00E5FF"
-        app:hintTextColor="#00E5FF"
-        android:layout_marginBottom="32dp">
-        <com.google.android.material.textfield.TextInputEditText
-            android:id="@+id/modelInput"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="gpt-4o-mini"
-            android:textColor="#FFFFFF"/>
-    </com.google.android.material.textfield.TextInputLayout>
+        android:text="gpt-4o-mini"
+        android:textColor="#FFFFFF"
+        android:textColorHint="#888888"
+        android:layout_marginBottom="32dp"/>
 
-    <com.google.android.material.button.MaterialButton
+    <Button
         android:id="@+id/startBtn"
         android:layout_width="match_parent"
         android:layout_height="60dp"
         android:text="AKTIFKAN AI"
         android:textStyle="bold"
-        app:cornerRadius="16dp"
-        app:backgroundTint="#00E5FF"
+        android:backgroundTint="#00E5FF"
         android:textColor="#000000"
         android:layout_marginBottom="16dp"/>
 
-    <com.google.android.material.button.MaterialButton
+    <Button
         android:id="@+id/stopBtn"
         android:layout_width="match_parent"
         android:layout_height="50dp"
         android:text="MATIKAN"
-        app:cornerRadius="16dp"
-        app:backgroundTint="#333333"
+        android:backgroundTint="#333333"
         android:textColor="#FF5252"/>
 </LinearLayout>
