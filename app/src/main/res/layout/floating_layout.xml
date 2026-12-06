@@ -12,10 +12,8 @@
         android:layout_width="300dp"
         android:layout_height="wrap_content"
         android:orientation="vertical"
-        android:background="#E6101014"
+        android:background="@drawable/hud_border"
         android:padding="16dp"
-        app:strokeColor="#00E5FF"
-        app:strokeWidth="2dp"
         android:layout_marginBottom="12dp"
         android:visibility="gone">
 
