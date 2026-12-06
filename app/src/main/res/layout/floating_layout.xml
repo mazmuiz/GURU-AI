@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:gravity="center">
+
+    <!-- HUD Menu Premium -->
+    <LinearLayout
+        android:id="@+id/menuLayout"
+        android:layout_width="300dp"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="#E6101014"
+        android:padding="16dp"
+        app:strokeColor="#00E5FF"
+        app:strokeWidth="2dp"
+        android:layout_marginBottom="12dp"
+        android:visibility="gone">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="AI INJECTOR ACTIVE"
+            android:textColor="#00E5FF"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginBottom="12dp"/>
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="120dp"
+            android:layout_marginBottom="12dp">
+            <TextView
+                android:id="@+id/answerText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="#FFFFFF"
+                android:textSize="14sp"
+                android:text="Menunggu soal..."/>
+        </ScrollView>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Opacity: 100%"
+            android:textColor="#00E5FF"
+            android:textSize="12sp"/>
+        <SeekBar
+            android:id="@+id/opacitySlider"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:progress="100"
+            android:progressTint="#00E5FF"
+            android:layout_marginBottom="12dp"/>
+
+        <Switch
+            android:id="@+id/autoScanSwitch"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Auto-Scan Mode"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="12dp"/>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnScan"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:text="SCAN SEKARANG"
+            app:cornerRadius="8dp"
+            app:backgroundTint="#00E5FF"
+            android:textColor="#000000"
+            android:layout_marginBottom="8dp"/>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnClose"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:text="TUTUP"
+            app:cornerRadius="8dp"
+            app:backgroundTint="#FF1744"
+            android:textColor="#FFFFFF"/>
+    </LinearLayout>
+
+    <!-- Logo Robot Utama -->
+    <ImageView
+        android:id="@+id/robotLogo"
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:src="@drawable/robot_mascot"
+        android:background="#E6101014"
+        android:padding="8dp"
+        android:elevation="10dp"/>
+
+    <!-- Titik Kecil (Mode Sembunyi) -->
+    <View
+        android:id="@+id/tinyDot"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:background="@drawable/circle_bg"
+        android:visibility="gone"/>
+</LinearLayout>
