@@ -2,27 +2,15 @@
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#121212"
     android:orientation="vertical"
     android:padding="24dp"
     android:gravity="center">
-
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="AI INJECTOR"
-        android:textColor="#00E5FF"
-        android:textSize="24sp"
-        android:textStyle="bold"
-        android:layout_marginBottom="32dp"/>
 
     <EditText
         android:id="@+id/apiKeyInput"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:hint="API Key"
-        android:textColor="#FFFFFF"
-        android:textColorHint="#888888"
         android:layout_marginBottom="16dp"/>
 
     <EditText
@@ -31,8 +19,6 @@
         android:layout_height="wrap_content"
         android:hint="API Base URL"
         android:text="https://api.openai.com/v1"
-        android:textColor="#FFFFFF"
-        android:textColorHint="#888888"
         android:layout_marginBottom="16dp"/>
 
     <EditText
@@ -41,8 +27,6 @@
         android:layout_height="wrap_content"
         android:hint="Model AI"
         android:text="gpt-4o-mini"
-        android:textColor="#FFFFFF"
-        android:textColorHint="#888888"
         android:layout_marginBottom="32dp"/>
 
     <Button
@@ -51,15 +35,11 @@
         android:layout_height="60dp"
         android:text="AKTIFKAN AI"
         android:textStyle="bold"
-        android:backgroundTint="#00E5FF"
-        android:textColor="#000000"
         android:layout_marginBottom="16dp"/>
 
     <Button
         android:id="@+id/stopBtn"
         android:layout_width="match_parent"
         android:layout_height="50dp"
-        android:text="MATIKAN"
-        android:backgroundTint="#333333"
-        android:textColor="#FF5252"/>
+        android:text="MATIKAN"/>
 </LinearLayout>
